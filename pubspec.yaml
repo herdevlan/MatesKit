@@ -1,0 +1,56 @@
+name: matekit
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.7.2 <4.0.0'
+
+dependencies:
+  bloc: ^9.1.0
+  bloc_concurrency: ^0.3.0
+  connectivity_plus: ^7.0.0
+  equatable: ^2.0.7
+  fl_chart: ^1.1.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  flutter_hooks: ^0.21.2
+  flutter_secure_storage: ^9.2.4
+  freezed_annotation: ^3.1.0
+  intl: ^0.20.2
+  isar: ^3.1.0+1
+  isar_flutter_libs:
+    path: ./local_packages/isar_flutter_libs
+  json_annotation: ^4.9.0
+  lucide_icons: ^0.257.0
+  path_provider: ^2.1.5
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  supabase_flutter: ^2.10.3
+  vector_math: 2.1.4
+  flutter_dotenv: ^5.1.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.13
+  isar_generator: ^3.1.0+1
+  freezed: ^3.0.0-0.0.dev
+  flutter_launcher_icons: ^0.14.4
+  image_picker: ^0.8.7+6
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+
+
